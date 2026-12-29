@@ -1,20 +1,8 @@
-# MiSTercade 2P Encoder V2 Mappings (No Menu Combo)
+# MiSTercade 2P Encoder V2 maps
 
-2P Encoder V2 No-Menu mapping database for the [MiSTercade 2P Encoder V2](https://misteraddons.com/products/mistercade-2p-encoder-board).
+Controller maps for the MiSTercade 2P Encoder V2. New games are added automatically.
 
-This variant has the **menu combo (Down + Start) disabled** so it cannot be accidentally triggered during gameplay.
+- No button shortcut for the MiSTer menu.
+- Start doesn't insert a coin.
 
-## How to Integrate into MiSTer Downloader
-
-Add the following to the end of `downloader.ini` on your MiSTer SD card:
-
-```ini
-[misteraddons/mistercade_2p_encoder_v2_nomenu_mappings]
-db_url = https://raw.githubusercontent.com/misteraddons/mistercade_2p_encoder_v2_nomenu_mappings/db/db.json.zip
-```
-
-Then run **downloader** or **update_all**.
-
-## All Mapping Variants
-
-See the full list of mapping repositories and variants at: https://github.com/misteraddons/mistercade_mappings
+To install these maps or choose others, use the [mapping installer](https://github.com/misteraddons/MiSTercade#recommended-installer).
