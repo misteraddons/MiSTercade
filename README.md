@@ -1,20 +1,8 @@
-# MiSTercade V1 Mappings (No Menu Combo)
+# MiSTercade V1 maps
 
-V1 No-Menu mapping database for the [MiSTercade](https://misteraddons.com/products/mistercade).
+Controller maps for the MiSTercade V1. For V1 boards with the firmware from before 2025. New games are added automatically.
 
-This variant has the **menu combo (Down + Start) disabled** so it cannot be accidentally triggered during gameplay.
+- No button shortcut for the MiSTer menu.
+- Start doesn't insert a coin.
 
-## How to Integrate into MiSTer Downloader
-
-Add the following to the end of `downloader.ini` on your MiSTer SD card:
-
-```ini
-[misteraddons/mistercade_nomenu_mappings]
-db_url = https://raw.githubusercontent.com/misteraddons/mistercade_nomenu_mappings/db/db.json.zip
-```
-
-Then run **downloader** or **update_all**.
-
-## All Mapping Variants
-
-See the full list of mapping repositories and variants at: https://github.com/misteraddons/mistercade_mappings
+To install these maps or choose others, use the [mapping installer](https://github.com/misteraddons/MiSTercade#recommended-installer).
