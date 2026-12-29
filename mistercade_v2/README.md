@@ -2,6 +2,8 @@
 
 This folder contains files for MiSTercade V2.
 
+Setup guide: [MiSTercade V2](https://docs.misteraddons.com/products/mistercade/v2/)
+
 ## Folders
 
 - [`mappings/`](mappings/) contains Downloader `.ini` choices for MiSTer `.map` files.

@@ -2,6 +2,8 @@
 
 This repo has MiSTercade mappings, firmware files, and installer scripts organized by MiSTercade version.
 
+Setup guides: [MiSTercade V1](https://docs.misteraddons.com/products/mistercade/v1/), [MiSTercade V2](https://docs.misteraddons.com/products/mistercade/v2/), [MiSTercade Versus](https://docs.misteraddons.com/products/mistercade/versus/)
+
 ## Recommended Installer
 
 1. Download [`mistercade_mapping_installer.sh`](mistercade_mapping_installer.sh) to your MiSTer SD card.
@@ -54,3 +56,6 @@ You can only have one downloader ini per MiSTercade version. Multiple downloader
 | [`mistercade_v1_2025/`](mistercade_v1_2025/) | MiSTercade V1 2025 | mappings, gamecontrollerdb, firmware |
 | [`mistercade_v2/`](mistercade_v2/) | MiSTercade V2 | mappings, gamecontrollerdb, firmware |
 | [`mistercade_2p_encoder_v2/`](mistercade_2p_encoder_v2/) | MiSTercade 2P Encoder V2 | mappings |
+| [`Scripts/_MiSTercade_V1_/`](Scripts/_MiSTercade_V1_/) | MiSTercade V1 | firmware from before V1 2025 and its updater |
+| [`Scripts/_MiSTercade_V2_/`](Scripts/_MiSTercade_V2_/) | MiSTercade V2 | firmware and the scripts that install it from the MiSTer |
+| [`linux/`](linux/) | All | `u-boot.txt`, which makes the MiSTer read USB controllers every millisecond |

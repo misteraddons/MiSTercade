@@ -2,6 +2,8 @@
 
 This folder contains files for MiSTercade V1 2025.
 
+Setup guide: [MiSTercade V1 2025](https://docs.misteraddons.com/products/mistercade/v1/)
+
 ## Folders
 
 - [`mappings/`](mappings/) contains Downloader `.ini` choices for MiSTer `.map` files.

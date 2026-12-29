@@ -1,11 +1,11 @@
 {
   "assets": [
     {
-      "description": "Latest official GP2040-CE MiSTercade V2 firmware (v0.7.12).",
-      "name": "GP2040-CE_0.7.12_MiSTercadeV2.uf2",
-      "sha256": "129c6dca7a0cac38fd3788bae0a311b103c23b0ad9443cf2a0b912e74d77b83c",
-      "size": 2427392,
-      "source": "https://github.com/OpenStickCommunity/GP2040-CE/releases/download/v0.7.12/GP2040-CE_0.7.12_MiSTercadeV2.uf2"
+      "description": "GP2040-CE MiSTercade V2 firmware (v0.8.0).",
+      "name": "GP2040-CE_0.8.0_MiSTercadeV2.uf2",
+      "sha256": "b37d6eb5b77db2cb9d851d744649c20a380829c46a9a3c12fabb342cbafe92bf",
+      "size": 3136512,
+      "source": "https://github.com/OpenStickCommunity/GP2040-CE/releases/download/v0.8.0/GP2040-CE_0.8.0_MiSTercadeV2.uf2"
     }
   ],
   "generated_by": "scripts/populate_consolidated_branches.py",
